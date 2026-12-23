@@ -1,0 +1,15 @@
+.vscode/
+.pm-check/
+
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/build/
+**/android/local.properties
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/ios/Pods/
+**/ios/.symlinks/
+**/android/.gradle/
+**/mono_ds/example/
+*.iml
